@@ -143,7 +143,12 @@
       <scope>test</scope>
     </dependency>
   </dependencies>
-
+  <distributionManagement>
+    <repository>
+        <id>nexus-releases</id>
+        <url>http://65.2.70.146:32769/repository/maven-releases/</url>
+    </repository>
+</distributionManagement>
   <build>
     <plugins>
       <plugin>
